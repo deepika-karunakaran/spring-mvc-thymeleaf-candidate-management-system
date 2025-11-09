@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Candidate Result</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<h2 th:text="'Welcome to the ' + ${course} + ' Course'">Java</h2>
+
+<div class="result-container">
+    <h3>Candidate Details</h3>
+
+    <p><strong>ID:</strong> <span th:text="${candidate.cid}">ID</span></p>
+    <p><strong>Name:</strong> <span th:text="${candidate.cname}">Name</span></p>
+    <p><strong>Mark 1:</strong> <span th:text="${candidate.mark1}">M1</span></p>
+    <p><strong>Mark 2:</strong> <span th:text="${candidate.mark2}">M2</span></p>
+    <p><strong>Mark 3:</strong> <span th:text="${candidate.mark3}">M3</span></p>
+    <p><strong>Mark 4:</strong> <span th:text="${candidate.mark4}">M4</span></p>
+    <p><strong>Mark 5:</strong> <span th:text="${candidate.mark5}">M5</span></p>
+    
+    <hr>
+
+    <p><strong>Total:</strong> <span th:text="${total}">Total</span></p>
+    <p><strong>Percentage:</strong> <span th:text="${percentage}">Percentage</span>%</p>
+</div>
+
+<br>
+
+<a th:href="@{/}" class="link-button">Back to Home</a>
+
+</body>
+</html>
